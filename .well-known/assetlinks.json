@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.railag.cocktails",
+      "sha256_cert_fingerprints": [
+        "16:7F:E3:6B:7D:9F:1A:14:0B:91:A8:45:C9:A2:9F:E5:F7:AE:C1:8D:86:98:FB:0F:80:18:D4:2F:4E:E2:98:AD"
+      ]
+    }
+  }
+]
